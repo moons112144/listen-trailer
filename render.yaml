@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: listen-trailer
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
